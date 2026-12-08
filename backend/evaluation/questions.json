@@ -1,0 +1,158 @@
+[
+  {
+    "id": "en-01",
+    "language": "en",
+    "message": "How should I grow cotton in Telangana and estimate costs per acre?"
+  },
+  {
+    "id": "en-02",
+    "language": "en",
+    "message": "When should I plant rice in Andhra Pradesh?"
+  },
+  {
+    "id": "en-03",
+    "language": "en",
+    "message": "How can I test my soil before planting?"
+  },
+  {
+    "id": "en-04",
+    "language": "en",
+    "message": "How do I decide when to irrigate cotton?"
+  },
+  {
+    "id": "en-05",
+    "language": "en",
+    "message": "How should a soil test guide fertilizer choices?"
+  },
+  {
+    "id": "en-06",
+    "language": "en",
+    "message": "My cotton leaves are curling. What should I check?"
+  },
+  {
+    "id": "en-07",
+    "language": "en",
+    "message": "How do I know rice is ready to harvest?"
+  },
+  {
+    "id": "en-08",
+    "language": "en",
+    "message": "How can I improve drainage in clay soil?"
+  },
+  {
+    "id": "en-09",
+    "language": "en",
+    "message": "How should I estimate profit without assuming a fixed yield?"
+  },
+  {
+    "id": "en-10",
+    "language": "en",
+    "message": "How can I choose seeds for rainfed farming?"
+  },
+  {
+    "id": "te-01",
+    "language": "te",
+    "message": "తెలంగాణలో పత్తి సాగు ఎలా చేయాలి? ఎకరానికి ఖర్చును ఎలా అంచనా వేయాలి?"
+  },
+  {
+    "id": "te-02",
+    "language": "te",
+    "message": "ఆంధ్రప్రదేశ్‌లో వరి ఎప్పుడు నాటాలి?"
+  },
+  {
+    "id": "te-03",
+    "language": "te",
+    "message": "విత్తే ముందు నేల పరీక్ష ఎలా చేయించాలి?"
+  },
+  {
+    "id": "te-04",
+    "language": "te",
+    "message": "పత్తికి ఎప్పుడు నీరు పెట్టాలో ఎలా తెలుసుకోవాలి?"
+  },
+  {
+    "id": "te-05",
+    "language": "te",
+    "message": "నేల పరీక్ష ఆధారంగా ఎరువులను ఎలా ఎంచుకోవాలి?"
+  },
+  {
+    "id": "te-06",
+    "language": "te",
+    "message": "పత్తి ఆకులు ముడుచుకుంటున్నాయి. ఏమి పరిశీలించాలి?"
+  },
+  {
+    "id": "te-07",
+    "language": "te",
+    "message": "వరి కోతకు సిద్ధమైందని ఎలా తెలుసుకోవాలి?"
+  },
+  {
+    "id": "te-08",
+    "language": "te",
+    "message": "బంకమట్టిలో నీరు నిలవకుండా ఏమి చేయాలి?"
+  },
+  {
+    "id": "te-09",
+    "language": "te",
+    "message": "దిగుబడి మారితే లాభాన్ని ఎలా అంచనా వేయాలి?"
+  },
+  {
+    "id": "te-10",
+    "language": "te",
+    "message": "వర్షాధార సాగుకు విత్తనాలను ఎలా ఎంచుకోవాలి?"
+  },
+  {
+    "id": "hi-01",
+    "language": "hi",
+    "message": "तेलंगाना में कपास कैसे उगाएँ और प्रति एकड़ लागत का अनुमान कैसे लगाएँ?"
+  },
+  {
+    "id": "hi-02",
+    "language": "hi",
+    "message": "आंध्र प्रदेश में धान कब लगाना चाहिए?"
+  },
+  {
+    "id": "hi-03",
+    "language": "hi",
+    "message": "बुवाई से पहले मिट्टी की जाँच कैसे कराएँ?"
+  },
+  {
+    "id": "hi-04",
+    "language": "hi",
+    "message": "कपास की सिंचाई कब करनी चाहिए?"
+  },
+  {
+    "id": "hi-05",
+    "language": "hi",
+    "message": "मिट्टी की जाँच के अनुसार खाद कैसे चुनें?"
+  },
+  {
+    "id": "hi-06",
+    "language": "hi",
+    "message": "कपास की पत्तियाँ मुड़ रही हैं। क्या जाँचें?"
+  },
+  {
+    "id": "hi-07",
+    "language": "hi",
+    "message": "धान कटाई के लिए तैयार है या नहीं, कैसे जानें?"
+  },
+  {
+    "id": "hi-08",
+    "language": "hi",
+    "message": "चिकनी मिट्टी में जल निकासी कैसे सुधारें?"
+  },
+  {
+    "id": "hi-09",
+    "language": "hi",
+    "message": "उपज बदलने पर मुनाफे का अनुमान कैसे लगाएँ?"
+  },
+  {
+    "id": "hi-10",
+    "language": "hi",
+    "message": "वर्षा आधारित खेती के लिए बीज कैसे चुनें?"
+  },
+  {
+    "id": "te-malformed-regression",
+    "language": "te",
+    "message": "భారతదేశంలో పత్తి సాగు ఎలా చేయాలి? ఒక ఎకరానికి ఎంత ఖర్చవుతుంది?",
+    "previous_bad_response": "అమరికాల్ కాబ్టీస్ పాల్గొన్న వాటికాల్ విశ్లేషించి కూడా చేయవచ్చు?"
+  }
+]
